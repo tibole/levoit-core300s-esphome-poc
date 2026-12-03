@@ -1,0 +1,10 @@
+.venv/
+.esphome/
+__pycache__/
+*.py[cod]
+secrets.yaml
+build/
+state/
+stock/*.bin
+stock/*.rel.bin
+*.log
